@@ -1,0 +1,15 @@
+=== Running independent verification suite (verify_independent.py) ===
+[INDEP-PASS] Lemma 5.2 (Lovasz Kruskal-Katona & left-shifting monotonicity) on C([6],2) and C([6],3)
+[INDEP-PASS] Positive control: complete 3-graph on 5 vertices attains exact Kruskal-Katona equality (10 -> 10)
+[INDEP-PASS] Antichain enumeration reproduces Dedekind numbers M(3)=20, M(4)=168
+[INDEP-PASS] Lemma 5.3 independently verified via antichain enumeration on all 167 nonempty down-sets in 2^[4]
+[INDEP-PASS] Negative control A: family missing empty set violates Lemma 5.3 at d=0 (0 < 1)
+[INDEP-PASS] Lemma 4.1 verified via explicit 0-1 matrix elimination (k=1..3, all d)
+[INDEP-PASS] Lemma 5.4 verified via explicit 0-1 matrix rank on subsets of F_2^4
+[INDEP-PASS] Theorem 4(2) 3-uniform off-diagonal independence verified via explicit 0-1 matrices (k=2)
+[INDEP-PASS] Theorem 1(1) truth-table verification of |A0|>=16 and |A1|>=4 on F_2^7 (d=2)
+[INDEP-PASS] Negative control B: explicit symmetric degree-2 polynomial on F_2^7 has NO 3-dim 0-subspace through 0 (showing k=2 bound is tight)
+[INDEP-PASS] Exact rational term-by-term proof of cosh(u) <= exp(u^2/2) (j=0..25)
+[INDEP-PASS] Theorem 3(b) exact rational margin (1 - eps/6)^2*(2 + eps) > 2 + eps/18 for eps in (0,1)
+[INDEP-PASS] Theorem 3(b) exact rational binomial tail <= delta/2 verified for r=10..60
+=== ALL INDEPENDENT CHECKS PASSED ===

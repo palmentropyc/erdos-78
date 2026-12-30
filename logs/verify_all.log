@@ -1,0 +1,34 @@
+=== Running primary verification suite (verify_all.py) ===
+[PASS] Lemma 2.2 (DLSZ) exhaustive on all 255 nonzero functions on F_2^3
+[PASS] Lemma 2.2 (DLSZ) sampled verification on F_3^4 and F_5^3
+[PASS] Lemma 2.3(1) binary diagonal degree halving (d=1..5 on F_2^4)
+[PASS] Lemma 2.3(2) affine-linear redundancy on F_2^4
+[PASS] Negative control 1: non-symmetric degree-2 h(x,z)=x_0 z_1 breaks diagonal halving (deg=2 > 1)
+[PASS] Lemma 2.4 double hockey-stick identity (m=0..25, d=1..12)
+[PASS] Corollary 1.1 upper bounds on B_q(k, d) and uniform constant <= 6
+  [INFO] F_2^7, d=2, s=1: Thm 1 guaranteed k>=2, observed min greedy dim=2
+  [INFO] F_2^10, d=2, s=1: Thm 1 guaranteed k>=3, observed min greedy dim=3
+  [INFO] F_2^9, d=2, s=2: Thm 1 guaranteed k>=1, observed min greedy dim=1
+  [INFO] F_2^9, d=3, s=1: Thm 1 guaranteed k>=1, observed min greedy dim=2
+[PASS] Theorem 1(1) greedy subspace and |A| >= 2^{n - s*B2_tilde} verified over F_2^n
+[PASS] Theorem 1(2) verified directly over F_3^4 (d=1)
+[PASS] Lemma 4.1 exact GF(2) off-diagonal rank R_off(k, d) for k=1..4, all d
+[PASS] Negative control 2: diagonal monomials create off-diagonal dependencies (9 polynomials, rank 6)
+[PASS] Theorem 2 critical constant 2*c0 = 0.220055728877
+[PASS] Theorem 2(3c) d=2 check
+[PASS] Theorem 2(3c) constant-degree upper-bound inequalities verified for d=2..12
+[PASS] Lemma 5.1 Gröbner footprint down-set and dimension identity on F_2^5 (28 sets)
+[PASS] Dedekind number M(3) = 20
+[PASS] Positive control: Lemma 5.3 equality attained on subcubes in {0,1}^3
+[PASS] Dedekind number M(4) = 168
+[PASS] Positive control: Lemma 5.3 equality attained on subcubes in {0,1}^4
+[PASS] Lemma 5.3 Down-Set Truncation Inequality exhaustive on {0,1}^3 and {0,1}^4
+[PASS] Negative control 3: non-down-set of size 8 in {0,1}^4 violates Lemma 5.3 (0 < 4)
+[PASS] Lemma 5.4 alternating-product off-diagonal rank verified on 12 subsets of F_2^5
+[PASS] Theorem 3(a) explicit all-n bounds verified for n=1..1000
+[PASS] Negative control 4: reducing d=7 to 6 at tight boundary n=2047 (r=14) breaks Thm 3(a) (20966050 < 33538049)
+[PASS] Theorem 3(c) polylogarithmic trade-off: theta=0.78644, gamma=1.34239
+[PASS] Theorem 4(2) exact 3-uniform GF(2) off-diagonal rank and lower bound (k=2,3)
+[PASS] Theorem 4(3) boundary r=3, alpha=1/2: r*beta*H2(alpha/(r*beta)) = 1.000000000000
+[PASS] Theorem 4(3) boundary r=4, alpha=1/2: r*beta*H2(alpha/(r*beta)) = 1.000000000000
+=== ALL PRIMARY CHECKS PASSED ===
